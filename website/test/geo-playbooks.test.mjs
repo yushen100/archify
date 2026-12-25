@@ -128,6 +128,238 @@ const specs = [
       'npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent <agent> --global --copy --yes',
     ],
   },
+  {
+    page: 'drawio-alternative',
+    sectionIds: ['verdict', 'editability-myth', 'patch-roundtrip', 'comparison', 'when-drawio-wins', 'workflow', 'faq'],
+    expectedCols: [3, 4],
+    requiredFacts: [
+      'Apache-2.0',
+      'Shift+E',
+      'movable',
+      'labels',
+      'localStorage',
+      '.patch.json',
+      'build --session',
+      '.excalidraw',
+      'archify export-excalidraw',
+      'archify story pptx',
+      'drawio-skill',
+      'archify-action',
+      'ts',
+      'py',
+      'java',
+      'kotlin',
+    ],
+  },
+  {
+    page: 'excalidraw-alternative',
+    sectionIds: ['verdict', 'raw-json-drift', 'sketch-and-export', 'comparison', 'when-excalidraw-wins', 'workflow', 'faq'],
+    expectedCols: [4],
+    requiredFacts: [
+      'Apache-2.0',
+      'Excalidraw MCP',
+      'sketch',
+      'pastel',
+      'playbook',
+      'notebook',
+      'archify export-excalidraw',
+      'Shift+E',
+      'localStorage',
+      '.patch.json',
+      'archify story pptx',
+      'archify-action',
+      'movable',
+      'labels',
+    ],
+  },
+  {
+    page: 'codebase-architecture-diagram',
+    sectionIds: ['verdict', 'local-pipeline', 'languages-provenance', 'oss-cases', 'ci-drift', 'comparison', 'faq'],
+    expectedCols: [4, 4],
+    requiredFacts: [
+      'Apache-2.0',
+      'code-analysis prepare',
+      'file:line',
+      'kotlin',
+      'archify-pr',
+      'archify-action',
+      'integrations/github-action/action.yml',
+      'fail-on-drift',
+      'GitDiagram',
+      'DeepWiki',
+      'Shift+E',
+      'archify story pptx',
+      'Ollama',
+    ],
+  },
+  {
+    page: 'cursor-diagrams',
+    sectionIds: ['verdict', 'install-setup', 'prompts', 'edit-and-bridge', 'comparison', 'troubleshooting', 'faq'],
+    expectedCols: [2, 4, 2],
+    requiredFacts: [
+      'Apache-2.0',
+      '--agent cursor',
+      '.agents/skills',
+      '~/.cursor/skills',
+      'archify-pr',
+      'doctor',
+      'code-analysis prepare',
+      'Ollama',
+      'Shift+E',
+      'movable',
+      'labels',
+      'localStorage',
+      '.patch.json',
+      'build --patch',
+      'archify story pptx',
+      '/mermaid-editor',
+      'Excalidraw MCP',
+      'visual_review: skipped',
+      'archify-action',
+    ],
+  },
+  {
+    page: 'architecture-diagram-examples',
+    sectionIds: ['verdict', 'oss-cases', 'ten-types', 'deep-and-task', 'try-live', 'faq'],
+    expectedCols: [4, 4],
+    requiredFacts: [
+      'Apache-2.0',
+      'langgenius/dify',
+      'ollama/ollama',
+      'google-gemini/gemini-cli',
+      'langchain-ai/langgraph',
+      'anomalyco/opencode',
+      'modelcontextprotocol/typescript-sdk',
+      'openai/codex',
+      'n8n-io/n8n',
+      'open-webui/open-webui',
+      'cline/cline',
+      'browser-use/browser-use',
+      'iflytek/astron-agent',
+      'spf13/cobra',
+      'architecture',
+      'workflow',
+      'sequence',
+      'dataflow',
+      'lifecycle',
+      'erd',
+      'class',
+      'tree',
+      'timeline',
+      'waterfall',
+      'Shift+E',
+      'movable',
+      'labels',
+      'localStorage',
+      '.patch.json',
+      'archify story pptx',
+      '/mermaid-editor',
+      'code-analysis prepare',
+      'Ollama',
+    ],
+  },
+  {
+    page: 'ai-sequence-diagram',
+    sectionIds: ['verdict', 'sequence-benchmark', 'comparison', 'edit-and-limits', 'live-examples', 'faq'],
+    expectedCols: [8, 8, 7, 3],
+    requiredFacts: [
+      'Apache-2.0',
+      'oauth2-pkce-sequence',
+      'redis-cache-aside',
+      '326.19',
+      '334.16',
+      '1831.95',
+      '1877.33',
+      '550.58',
+      '493.7',
+      '44.4',
+      '43.59',
+      '14.52',
+      '12.22',
+      'topology-ordered-edges-no-lifelines',
+      'kafka-retry-dlq',
+      'rag-pipeline',
+      '129',
+      '8.13 px',
+      'Shift+E',
+      'labels',
+      'localStorage',
+      '.patch.json',
+      'build --patch',
+      'archify story pptx',
+      '/mermaid-editor',
+      'PlantUML',
+      'Mermaid',
+    ],
+  },
+  {
+    page: 'diagram-design-alternative',
+    sectionIds: ['verdict', 'architecture-difference', 'editability-and-exports', 'comparison', 'when-diagram-design-wins', 'workflow', 'faq'],
+    expectedCols: [3],
+    requiredFacts: [
+      'Apache-2.0',
+      'MIT',
+      'cathrynlavery/diagram-design',
+      'JSON IR',
+      'Shift+E',
+      'localStorage',
+      '.patch.json',
+      'build --patch',
+      '.excalidraw',
+      'archify story pptx',
+      'Playwright',
+      'archify-action',
+      '/mermaid-editor',
+    ],
+  },
+  {
+    page: 'd2-alternative',
+    sectionIds: ['verdict', 'benchmark', 'wide-canvas-tradeoff', 'feature-comparison', 'when-d2-wins', 'workflow', 'faq'],
+    expectedCols: [4, 3],
+    requiredFacts: [
+      'Apache-2.0',
+      'v0.6.9',
+      '99.02 ms',
+      '570.17 ms',
+      '26.5 KiB',
+      '203.4 KiB',
+      '10 / 12',
+      '9 / 12',
+      '0.77',
+      '0.51',
+      '5.88 px',
+      '3483×535',
+      '0.357',
+      'Shift+E',
+      '.patch.json',
+      '.excalidraw',
+      'archify story pptx',
+      '/mermaid-editor',
+    ],
+  },
+  {
+    page: 'plantuml-alternative',
+    sectionIds: ['verdict', 'benchmark', 'tradeoffs', 'feature-comparison', 'when-plantuml-wins', 'workflow', 'faq'],
+    expectedCols: [4, 3],
+    requiredFacts: [
+      'Apache-2.0',
+      '1.2025.0',
+      '543.95 ms',
+      '570.17 ms',
+      '9.3 KiB',
+      '203.4 KiB',
+      '10 / 12',
+      'rate-limiter-state',
+      'saas-tenancy-erd',
+      '1836×137',
+      'JVM',
+      'Shift+E',
+      '.patch.json',
+      '.excalidraw',
+      'archify story pptx',
+      '/mermaid-editor',
+    ],
+  },
 ];
 
 for (const spec of specs) {
@@ -226,6 +458,15 @@ test('all GEO playbooks are in sitemap and cross-linked from key hub pages', () 
   const urls = parseSitemap(fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8'));
   const slugs = [
     'mermaid-alternative',
+    'drawio-alternative',
+    'excalidraw-alternative',
+    'diagram-design-alternative',
+    'd2-alternative',
+    'plantuml-alternative',
+    'codebase-architecture-diagram',
+    'cursor-diagrams',
+    'architecture-diagram-examples',
+    'ai-sequence-diagram',
     'claude-code-codex-diagrams',
     'offline-edit-excalidraw-pptx',
     'pr-diff-ci-drift',
@@ -235,14 +476,44 @@ test('all GEO playbooks are in sitemap and cross-linked from key hub pages', () 
     assert.ok(urls.includes(`https://archify.si/${slug}`), `sitemap includes ${slug}`);
     assert.ok(urls.includes(`https://archify.si/zh/${slug}`), `sitemap includes zh/${slug}`);
   }
+  const wave15Slugs = ['drawio-alternative', 'excalidraw-alternative', 'codebase-architecture-diagram'];
+  const wave17Slugs = ['cursor-diagrams', 'architecture-diagram-examples', 'ai-sequence-diagram'];
+  const wave18Slugs = ['diagram-design-alternative', 'd2-alternative', 'plantuml-alternative'];
   for (const lang of ['en', 'zh']) {
     const prefix = lang === 'zh' ? 'zh/' : '';
     for (const hub of ['compare', 'agent-diagrams', 'benchmark', 'cases/git-architecture-review', 'mermaid-alternative', 'claude-code-codex-diagrams']) {
       const html = fs.readFileSync(path.join(output, `${prefix}${hub}.html`), 'utf8');
       for (const target of slugs) {
         if (hub === target) continue;
+        if (wave15Slugs.includes(target) && ['benchmark', 'cases/git-architecture-review', 'claude-code-codex-diagrams'].includes(hub)) continue;
+        if (wave17Slugs.includes(target) && hub === 'cases/git-architecture-review') continue;
+        if (wave18Slugs.includes(target) && ['cases/git-architecture-review', 'claude-code-codex-diagrams'].includes(hub)) continue;
         assert.ok(html.includes(`href="${prefix}${target}${extension}"`), `${prefix}${hub} links to ${prefix}${target}${extension}`);
       }
+    }
+    for (const hub of ['compare', 'agent-diagrams', 'mermaid-alternative', 'mermaid-editor']) {
+      const html = fs.readFileSync(path.join(output, `${prefix}${hub}.html`), 'utf8');
+      for (const target of [...wave15Slugs, ...wave17Slugs]) {
+        assert.ok(html.includes(`href="${prefix}${target}${extension}"`), `${prefix}${hub} links to ${prefix}${target}${extension}`);
+      }
+    }
+    for (const hub of ['compare', 'agent-diagrams', 'benchmark', 'mermaid-alternative']) {
+      const html = fs.readFileSync(path.join(output, `${prefix}${hub}.html`), 'utf8');
+      for (const target of wave18Slugs) {
+        assert.ok(html.includes(`href="${prefix}${target}${extension}"`), `${prefix}${hub} links to ${prefix}${target}${extension}`);
+      }
+    }
+    for (const hub of ['cases', 'benchmark', 'claude-code-codex-diagrams']) {
+      const html = fs.readFileSync(path.join(output, `${prefix}${hub}.html`), 'utf8');
+      for (const target of wave17Slugs) {
+        assert.ok(html.includes(`href="${prefix}${target}${extension}"`), `${prefix}${hub} links to ${prefix}${target}${extension}`);
+      }
+    }
+    // Verify benchmark and compare render visible FAQ sections matching FAQPage JSON-LD.
+    for (const faqHub of ['benchmark', 'compare']) {
+      const html = fs.readFileSync(path.join(output, `${prefix}${faqHub}.html`), 'utf8');
+      assert.match(html, /class="page-faq"/, `${prefix}${faqHub} renders visible FAQ`);
+      assert.match(html, /"@type":"FAQPage"/, `${prefix}${faqHub} includes FAQPage JSON-LD`);
     }
   }
 });
